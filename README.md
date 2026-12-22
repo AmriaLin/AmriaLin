@@ -85,6 +85,12 @@
 ![Pop!OS](https://img.shields.io/badge/popos-%2348B9C7.svg?style=for-the-badge&logo=popos&logoColor=white)  ![Red Hat](https://img.shields.io/badge/Red%20Hat-%23EE0000.svg?style=for-the-badge&logo=redhat&logoColor=white)  ![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-%2310B981.svg?style=for-the-badge&logo=rockylinux&logoColor=white)  ![Slackware](https://img.shields.io/badge/slackware-%23000000.svg?style=for-the-badge&logo=slackware&logoColor=white)  ![Solus](https://img.shields.io/badge/Solus-%23f2f2f2.svg?style=for-the-badge&logo=solus&logoColor=5294E2)  ![SUSE](https://img.shields.io/badge/SUSE-%230C322C.svg?style=for-the-badge&logo=SUSE&logoColor=white)  ![Tails](https://img.shields.io/badge/tails-%2356347C.svg?style=for-the-badge&logo=tails&logoColor=white)  
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Ubuntu MATE](https://img.shields.io/badge/Ubuntu%20MATE-%2384A454.svg?style=for-the-badge&logo=Ubuntu-MATE&logoColor=white)  ![Unraid](https://img.shields.io/badge/unraid-%23F15A2C.svg?style=for-the-badge&logo=unraid&logoColor=white)  ![Wear OS](https://img.shields.io/badge/Wear%20OS-%234285F4.svg?style=for-the-badge&logo=wear-os&logoColor=white)  ![Zorin OS](https://img.shields.io/badge/Zorin%20OS-%2310AAEB.svg?style=for-the-badge&logo=zorin&logoColor=white)  
 
+## CTF Skills
+
+<sub>五个方向，都碰过一点（</sub>
+
+![PWN](https://img.shields.io/badge/PWN-binary%20exploitation-B71C1C?style=for-the-badge)  ![OSINT](https://img.shields.io/badge/OSINT-open%20source%20intel-00695C?style=for-the-badge)  ![REV](https://img.shields.io/badge/REV-reverse%20engineering-4A148C?style=for-the-badge)  ![WEB](https://img.shields.io/badge/WEB-web%20exploitation-0D47A1?style=for-the-badge)  ![MISC](https://img.shields.io/badge/MISC-everything%20else-37474F?style=for-the-badge)  
+
 ---
 
 赞助：`TZFzy7zuhv2Fz5u3nF4cwNngwjsMAWZ87L` USDT和TRON
